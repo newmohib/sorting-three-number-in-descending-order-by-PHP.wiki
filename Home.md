@@ -1,5 +1,5 @@
 Welcome to the sorting three number in descending order by PHP wiki!
-
+<code>
 <?php
 
 $a=(int)10;
@@ -26,3 +26,4 @@ echo "the number is desinding order<br> $a." , ".$b." , ".$c";
 
 ?>
 
+</code>
